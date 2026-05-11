@@ -1,0 +1,12 @@
+path: C:\Users\TapTap\Desktop\布料识别缺陷\dataset
+train: images/train
+test: images/test
+val: images/val
+
+names:
+  0: color
+  1: cut
+  2: fold
+  3: glue
+  4: poke
+  5: good

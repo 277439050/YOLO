@@ -1,0 +1,11 @@
+path: C:\Users\TapTap\Desktop\C_annotation\leather_test\datasets
+train: images/train
+val: images/val
+
+names:
+  0: color
+  1: cut
+  2: fold
+  3: glue
+  4: poke
+  5: good
